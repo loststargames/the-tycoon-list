@@ -53,4 +53,22 @@ export const gamesL: Game[] = [
     gameplayType: [GameplayType.TopDown2D],
     pricing: [Pricing.NotSet],
   },
+  {
+    title: "Legends of Rock",
+    description:
+      "Start as a broke musician. Build your rock band, master songwriting, rehearsals, and gigs, and juggle a day job to pay the bills. Shop for records, instruments, and groceries, recruit bandmates, and earn your place in the Hall of Fame.",
+    year: 2026,
+    releaseDate: "11-05-2026",
+    themes: [Theme.Music, Theme.MusicArtist, Theme.LifeSim],
+    platforms: [Platform.PC, Platform.Mac, Platform.Linux],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/4227560/Legends_of_Rock/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.PointClick],
+    pricing: [Pricing.MoreThan10LessThan30],
+  },
 ];
