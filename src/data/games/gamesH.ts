@@ -143,4 +143,21 @@ export const gamesH: Game[] = [
     gameplayType: [GameplayType.TopDown3D],
     pricing: [Pricing.MoreThan10LessThan30],
   },
+  {
+    title: "Hotel Giant",
+    description:
+      "Become the ultimate hotel-mogul! You now have the chance to prove your managerial and planning skills in the hotel industry.",
+    year: 2002,
+    themes: [Theme.Hotel],
+    platforms: [Platform.PC],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/502460/Hotel_Giant/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.TopDown3D],
+    pricing: [Pricing.LessThan10],
+  },
 ];

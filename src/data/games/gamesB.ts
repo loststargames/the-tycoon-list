@@ -141,4 +141,40 @@ export const gamesB: Game[] = [
     gameplayType: [GameplayType.TopDown3D],
     pricing: [Pricing.MoreThan10LessThan30],
   },
+  {
+    title: "Board Game Tycoon",
+    description:
+      "Start your own board game publishing company! Name your games, combine different themes and mechanics, and customize their covers. Let your prototypes be playtested, refine your ideas, and publish your games. Invite creators, win over fans and critics, and win prestigious awards.",
+    year: 2027,
+    releaseDate: "TBA",
+    themes: [Theme.GameDev, Theme.ProductDevelopment],
+    platforms: [Platform.PC, Platform.Mac, Platform.Linux],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/5364320/Board_Game_Tycoon/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.PointClick],
+    pricing: [Pricing.NotSet],
+  },
+  {
+    title: "Building to the Sky",
+    description:
+      "A tower-building management sim you can read like an architect's drawing. Build a classic side-on 2D tower or a 3D landmark you can slice open floor by floor, run it for thousands of tenants, and switch any time between rendered, blueprint and CAD views.",
+    year: 2027,
+    releaseDate: "04-03-2027",
+    themes: [Theme.Office, Theme.PropertyRentals, Theme.Retail],
+    platforms: [Platform.PC],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/5576380/Building_to_the_Sky/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.BuildingBlocks],
+    pricing: [Pricing.NotSet],
+  },
 ];

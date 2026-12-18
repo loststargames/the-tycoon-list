@@ -107,4 +107,22 @@ export const gamesO: Game[] = [
     gameplayType: [GameplayType.BuildingBlocks],
     pricing: [Pricing.Free],
   },
+  {
+    title: "OmniMart Tycoon",
+    description:
+      "Build the Supermarket of your Dreams! Design complex store layouts, optimize daily supply chains, and set prices. Hire staff and watch hundreds of simulated shoppers navigate your aisles as you balance profits with ultimate customer satisfaction.",
+    year: 2027,
+    releaseDate: "11-03-2027",
+    themes: [Theme.Retail],
+    platforms: [Platform.PC],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/5015550/OmniMart_Tycoon/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.TopDown2D],
+    pricing: [Pricing.NotSet],
+  },
 ];

@@ -342,4 +342,59 @@ export const gamesP: Game[] = [
     gameplayType: [GameplayType.Isometric],
     pricing: [Pricing.MoreThan10LessThan30],
   },
+  {
+    title: "Planet Zoo 2",
+    description:
+      "Build a wilder world in Planet Zoo 2. Create distinctive zoos around the globe filled with awe-inspiring animals, including fully aquatic and flying species, before taking your experience beyond the zoo to release your animals into expansive Wildlife Reserves.",
+    year: 2026,
+    releaseDate: "13-10-2026",
+    themes: [Theme.Zoo],
+    platforms: [Platform.PC],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/3219030/Planet_Zoo_2/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.TopDown3D],
+    pricing: [Pricing.MoreThan30],
+  },
+  {
+    title: "Parkitect",
+    description:
+      "Parkitect is a business simulation game that charges you with the construction and management of theme parks! Bringing back the best of classic theme park games with many new features and content on top. Now supports online co-op with up to 8 players!",
+    year: 2018,
+    releaseDate: "29-11-2018",
+    themes: [Theme.ThemePark],
+    platforms: [Platform.PC, Platform.Mac, Platform.Linux],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/453090/Parkitect/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.TopDown3D],
+    pricing: [Pricing.MoreThan10LessThan30],
+    hasMultiplayer: true,
+  },
+  {
+    title: "Portside: Cruise Manager",
+    description:
+      "Build and run your own cruise ship in this cosy, comical management sim. Design every deck, hire a crew, keep passengers fed, rested and entertained, and turn a tired little river boat into the pride of Portside Cruises.",
+    year: 2027,
+    releaseDate: "TBA",
+    themes: [Theme.Hotel, Theme.Transportation],
+    platforms: [Platform.PC],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/5007170/Portside_Cruise_Manager/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.TopDown3D],
+    pricing: [Pricing.NotSet],
+  },
 ];

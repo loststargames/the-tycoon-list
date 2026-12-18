@@ -397,4 +397,22 @@ export const gamesC: Game[] = [
     gameplayType: [GameplayType.TopDown2D],
     pricing: [Pricing.NotSet],
   },
+  {
+    title: "Console War Giant: A Turn-Based Tycoon",
+    description:
+      "Console War Giant is a turn-based management game that puts you in charge of a young company producing video game consoles! The gaming industry is still in its infancy. A place under the sun is yours to claim!",
+    year: 2026,
+    releaseDate: "02-11-2026",
+    themes: [Theme.Hardware, Theme.ProductDevelopment],
+    platforms: [Platform.PC, Platform.Linux],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/4116640/Console_War_Giant_A_TurnBased_Tycoon/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.PointClick],
+    pricing: [Pricing.MoreThan10LessThan30],
+  },
 ];
