@@ -2932,9 +2932,9 @@
       "fetchedAt": "2026-12-18T01:51:07.747Z",
       "reviewScore": null,
       "reviewScoreDesc": null,
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0
+      "totalReviews": 7228,
+      "totalPositive": 6760,
+      "totalNegative": 468
     },
     "464920": {
       "name": "Surviving Mars",
@@ -3233,9 +3233,9 @@
       "fetchedAt": "2026-12-18T01:51:20.355Z",
       "reviewScore": null,
       "reviewScoreDesc": null,
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0
+      "totalReviews": 19,
+      "totalPositive": 14,
+      "totalNegative": 5
     },
     "503940": {
       "name": "Railway Empire",
@@ -10791,9 +10791,9 @@
       "fetchedAt": "2026-12-18T01:50:54.997Z",
       "reviewScore": null,
       "reviewScoreDesc": null,
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0
+      "totalReviews": 8045,
+      "totalPositive": 5437,
+      "totalNegative": 2608
     },
     "3244160": {
       "name": "Skingdom",
@@ -11508,8 +11508,8 @@
       "fetchedAt": "2026-12-18T01:50:42.049Z",
       "reviewScore": null,
       "reviewScoreDesc": null,
-      "totalReviews": 0,
-      "totalPositive": 0,
+      "totalReviews": 12,
+      "totalPositive": 12,
       "totalNegative": 0
     },
     "4140740": {
@@ -11632,9 +11632,9 @@
       "fetchedAt": "2026-12-18T01:07:10.548Z",
       "reviewScore": null,
       "reviewScoreDesc": null,
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0
+      "totalReviews": 31,
+      "totalPositive": 28,
+      "totalNegative": 3
     },
     "4249850": {
       "name": "E-Shop Tycoon",
@@ -12293,10 +12293,10 @@
         "Early Access"
       ],
       "reviewScore": 0,
-      "reviewScoreDesc": "No user reviews",
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0,
+      "reviewScoreDesc": null,
+      "totalReviews": 1294,
+      "totalPositive": 1255,
+      "totalNegative": 39,
       "fetchedAt": "2026-12-18T00:18:27.087Z",
       "screenshots": [
         {
@@ -12421,9 +12421,9 @@
         "Strategy"
       ],
       "reviewScore": 0,
-      "reviewScoreDesc": "No user reviews",
-      "totalReviews": 0,
-      "totalPositive": 0,
+      "reviewScoreDesc": null,
+      "totalReviews": 20,
+      "totalPositive": 20,
       "totalNegative": 0,
       "fetchedAt": "2026-12-18T00:09:46.336Z",
       "screenshots": [
@@ -13149,10 +13149,10 @@
         "Simulation"
       ],
       "reviewScore": 0,
-      "reviewScoreDesc": "No user reviews",
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0,
+      "reviewScoreDesc": null,
+      "totalReviews": 223,
+      "totalPositive": 189,
+      "totalNegative": 34,
       "fetchedAt": "2026-12-17T23:36:47.804Z",
       "screenshots": [
         {
@@ -13591,10 +13591,10 @@
         }
       ],
       "reviewScore": 0,
-      "reviewScoreDesc": "No user reviews",
-      "totalReviews": 0,
-      "totalPositive": 0,
-      "totalNegative": 0,
+      "reviewScoreDesc": null,
+      "totalReviews": 178,
+      "totalPositive": 128,
+      "totalNegative": 50,
       "fetchedAt": "2026-12-18T00:08:26.071Z"
     },
     "5032820": {
