@@ -52,4 +52,22 @@ export const gamesD: Game[] = [
     gameplayType: [GameplayType.TopDown3D],
     pricing: [Pricing.MoreThan10LessThan30],
   },
+  {
+    title: "Data Center Tycoon",
+    description:
+      "Sell your first server before you own a rack. Build a hosting company from a garage workbench in this top-down management sim. Set your prices, ship servers, and expand into halls you have to power, cool, and keep online.",
+    year: 2027,
+    releaseDate: "TBA",
+    themes: [Theme.Hardware],
+    platforms: [Platform.PC, Platform.Linux],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/4336800/Data_Center_Tycoon/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.TopDown2D],
+    pricing: [Pricing.NotSet],
+  },
 ];
