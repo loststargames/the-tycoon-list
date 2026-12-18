@@ -415,4 +415,21 @@ export const gamesC: Game[] = [
     gameplayType: [GameplayType.PointClick],
     pricing: [Pricing.MoreThan10LessThan30],
   },
+  {
+    title: "Chris Sawyer's Locomotion",
+    description:
+      "Explore a vast and detailed world and build a Transportation Empire! Lay down tracks, roads, and bridges. Use railroads, trucking lines, buses, airplanes, and ships to outmaneuver ruthless competitors as the years advance from 1900 to 2000 and beyond.",
+    year: 2004,
+    themes: [Theme.Transportation, Theme.Railroads],
+    platforms: [Platform.PC],
+    stores: [Store.Steam],
+    links: [
+      {
+        url: "https://store.steampowered.com/app/356430/Chris_Sawyers_Locomotion/",
+        name: Store.Steam,
+      },
+    ],
+    gameplayType: [GameplayType.Isometric],
+    pricing: [Pricing.LessThan10],
+  },
 ];
