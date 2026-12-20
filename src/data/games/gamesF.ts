@@ -106,4 +106,25 @@ export const gamesF: Game[] = [
     gameplayType: [GameplayType.TopDown2D],
     pricing: [Pricing.NotSet],
   },
+  {
+    title: "Fourways",
+    description:
+      "Run a transport company across five eras, starting in 1950. Haul coal from mines to power stations, link growing towns by bus and train, and expand into shipping and aviation as rivals compete for the same cargo.",
+    year: 2026,
+    themes: [Theme.Transportation, Theme.Railroads, Theme.Industry],
+    platforms: [Platform.PC, Platform.Mac],
+    stores: [Store.Itchio, Store.OwnWebsite],
+    links: [
+      {
+        url: "https://neptrino.itch.io/fourways",
+        name: Store.Itchio,
+      },
+      {
+        url: "https://fourways-game.com/",
+        name: Store.OwnWebsite,
+      },
+    ],
+    gameplayType: [GameplayType.Isometric],
+    pricing: [Pricing.LessThan10],
+  },
 ];
